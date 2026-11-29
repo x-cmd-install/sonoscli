@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: sonoscli-bin
+  binname: sonoscli-bin
+  visiblename: sonoscli-bin
+  version: 0.3.6
+  origversion: 0.3.6-1
+  status: newest
+  summary: Control Sonos speakers from your terminal
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
 - repo: freebsd
   srcname: misc/sonoscli
   binname: sonoscli
