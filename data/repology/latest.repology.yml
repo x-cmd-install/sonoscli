@@ -33,6 +33,17 @@
     - j10ccc@github
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: sonoscli
+  visiblename: sonoscli
+  version: 0.3.6
+  origversion: null
+  status: newest
+  summary: Control Sonos speakers from your terminal over LAN (UPnP/SOAP)
+  maintainers:
+    - j10ccc@github
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: sonoscli
   visiblename: sonoscli
