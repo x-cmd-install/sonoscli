@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2062,
       "digest": "sha256:41689fdef5dc154e6d5477d0aa24d27e4cc80ff92f4aa5836f7033e7c50a1511",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-16T07:41:53Z",
       "updated_at": "2026-11-16T07:41:53Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.3.6/ASSET-INVENTORY.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1071,
       "digest": "sha256:79d4541d1206773e7a19daae8dedf4b2d4837440eb6ae6fc7df472c642264c4a",
-      "download_count": 33,
+      "download_count": 36,
       "created_at": "2026-11-16T07:41:54Z",
       "updated_at": "2026-11-16T07:41:54Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.3.6/SHA256SUMS"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2389,
       "digest": "sha256:907de72a5faf40270f05328d80c51d15ad3c3df90b81779e671224380cceae5d",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-11-16T07:41:54Z",
       "updated_at": "2026-11-16T07:41:55Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.3.6/SIGNING-MANIFEST.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4138504,
       "digest": "sha256:f0f3777d50d050f98c5cd25b44a839fbfeff0d4e173ff13c570f7b3564f0f50d",
-      "download_count": 3978,
+      "download_count": 4142,
       "created_at": "2026-11-16T07:41:56Z",
       "updated_at": "2026-11-16T07:41:57Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4503421,
       "digest": "sha256:8af3567397b37822cf3260cd4d79cfa9fdffad5cdcf4a963c7506a2f5a4910db",
-      "download_count": 4211,
+      "download_count": 4388,
       "created_at": "2026-11-16T07:41:57Z",
       "updated_at": "2026-11-16T07:41:57Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4034697,
       "digest": "sha256:2b419de3e7cacbf61576242464ab7ca2d594f5b7f2278f9c4d26a96a2f9b72ea",
-      "download_count": 3512,
+      "download_count": 3648,
       "created_at": "2026-11-16T07:41:58Z",
       "updated_at": "2026-11-16T07:41:58Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_linux_arm64.tar.gz"
