@@ -14,11 +14,11 @@ x install sonoscli
 
 ## Code insight
 
-Total: **20,210** lines of code across **158** files in the top 5 languages.
+Total: **23,523** lines of code across **175** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 19,212 | 269 | 2,233 | 153 |
+| Go | 22,524 | 258 | 2,359 | 170 |
 | JavaScript | 918 | 7 | 38 | 2 |
 | Makefile | 34 | 0 | 10 | 1 |
 | Dockerfile | 24 | 1 | 3 | 1 |
@@ -32,8 +32,8 @@ Total: **20,210** lines of code across **158** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.3.6` (2026-11-16)
-- **Last commit**: 2026-11-16
+- **Latest**: `v0.4.0` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 12
 
 ## Popularity
@@ -42,35 +42,35 @@ Total: **20,210** lines of code across **158** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 148
+- **Releases**: 10 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 157
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 2 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 2 | 5 | 1 | 0 | 0 | 5 |
-| 90d | 2026-09-12 | 2 | 5 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-14 | 4 | 14 | 1 | 2 | 0 | 20 |
-| 360d | 2025-12-16 | 8 | 19 | 1 | 9 | 0 | 58 |
-| last720d | 2024-12-21 | 9 | 20 | 1 | 9 | 0 | 148 |
+| 30d | 2026-11-12 | 2 | 11 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-13 | 3 | 14 | 0 | 0 | 0 | 14 |
+| 90d | 2026-09-13 | 3 | 14 | 0 | 0 | 0 | 14 |
+| last180d | 2026-06-15 | 5 | 23 | 0 | 2 | 0 | 29 |
+| 360d | 2025-12-17 | 9 | 28 | 0 | 9 | 0 | 67 |
+| last720d | 2024-12-22 | 10 | 29 | 0 | 9 | 0 | 157 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ASSET-INVENTORY.json](https://github.com/steipete/sonoscli/releases/download/v0.3.6/ASSET-INVENTORY.json) | 2.0 KiB | `other` |
-| [RELEASE-NOTES.md](https://github.com/steipete/sonoscli/releases/download/v0.3.6/RELEASE-NOTES.md) | 683 B | `other` |
-| [SHA256SUMS](https://github.com/steipete/sonoscli/releases/download/v0.3.6/SHA256SUMS) | 1.0 KiB | `other` |
-| [SIGNING-MANIFEST.json](https://github.com/steipete/sonoscli/releases/download/v0.3.6/SIGNING-MANIFEST.json) | 2.3 KiB | `other` |
-| [sonoscli_0.3.6_darwin_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_darwin_amd64.tar.gz) | 4.5 MiB | `native/darwin/x64` |
-| [sonoscli_0.3.6_darwin_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_darwin_arm64.tar.gz) | 3.9 MiB | `native/darwin/arm64` |
-| [sonoscli_0.3.6_linux_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_linux_amd64.tar.gz) | 4.3 MiB | `native/linux/x64` |
-| [sonoscli_0.3.6_linux_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_linux_arm64.tar.gz) | 3.8 MiB | `native/linux/arm64` |
-| [sonoscli_0.3.6_macos-universal.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_macos-universal.tar.gz) | 8.4 MiB | `native/darwin/x64` |
-| [sonoscli_0.3.6_universal_darwin_all.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_universal_darwin_all.tar.gz) | 8.4 MiB | `native/darwin/x64` |
-| [sonoscli_0.3.6_windows_amd64.zip](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_windows_amd64.zip) | 4.4 MiB | `native/win/x64` |
-| [sonoscli_0.3.6_windows_arm64.zip](https://github.com/steipete/sonoscli/releases/download/v0.3.6/sonoscli_0.3.6_windows_arm64.zip) | 3.9 MiB | `native/win/arm64` |
+| [ASSET-INVENTORY.json](https://github.com/steipete/sonoscli/releases/download/v0.4.0/ASSET-INVENTORY.json) | 2.0 KiB | `other` |
+| [RELEASE-NOTES.md](https://github.com/steipete/sonoscli/releases/download/v0.4.0/RELEASE-NOTES.md) | 3.6 KiB | `other` |
+| [SHA256SUMS](https://github.com/steipete/sonoscli/releases/download/v0.4.0/SHA256SUMS) | 1.0 KiB | `other` |
+| [SIGNING-MANIFEST.json](https://github.com/steipete/sonoscli/releases/download/v0.4.0/SIGNING-MANIFEST.json) | 2.3 KiB | `other` |
+| [sonoscli_0.4.0_darwin_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_darwin_amd64.tar.gz) | 4.5 MiB | `native/darwin/x64` |
+| [sonoscli_0.4.0_darwin_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_darwin_arm64.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
+| [sonoscli_0.4.0_linux_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_linux_amd64.tar.gz) | 4.4 MiB | `native/linux/x64` |
+| [sonoscli_0.4.0_linux_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_linux_arm64.tar.gz) | 3.9 MiB | `native/linux/arm64` |
+| [sonoscli_0.4.0_macos-universal.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_macos-universal.tar.gz) | 8.5 MiB | `native/darwin/x64` |
+| [sonoscli_0.4.0_universal_darwin_all.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_universal_darwin_all.tar.gz) | 8.5 MiB | `native/darwin/x64` |
+| [sonoscli_0.4.0_windows_amd64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_windows_amd64.zip) | 4.5 MiB | `native/win/x64` |
+| [sonoscli_0.4.0_windows_arm64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_windows_arm64.zip) | 4.0 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for sonoscli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:19:44Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:19:00Z._
