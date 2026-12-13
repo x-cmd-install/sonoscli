@@ -14,11 +14,11 @@ x install sonoscli
 
 ## Code insight
 
-Total: **23,523** lines of code across **175** files in the top 5 languages.
+Total: **24,174** lines of code across **178** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 22,524 | 258 | 2,359 | 170 |
+| Go | 23,175 | 258 | 2,387 | 173 |
 | JavaScript | 918 | 7 | 38 | 2 |
 | Makefile | 34 | 0 | 10 | 1 |
 | Dockerfile | 24 | 1 | 3 | 1 |
@@ -38,22 +38,22 @@ Total: **23,523** lines of code across **175** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 195 · **Forks**: 35 · **Open issues**: 9 · **Contributors**: 9
+- **Stars**: 195 · **Forks**: 35 · **Open issues**: 9 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 157
+- **Releases**: 10 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 158
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 11 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-13 | 3 | 14 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-13 | 3 | 14 | 0 | 0 | 0 | 14 |
-| last180d | 2026-06-15 | 5 | 23 | 0 | 2 | 0 | 29 |
-| 360d | 2025-12-17 | 9 | 28 | 0 | 9 | 0 | 67 |
-| last720d | 2024-12-22 | 10 | 29 | 0 | 9 | 0 | 157 |
+| 30d | 2026-11-13 | 2 | 12 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-14 | 3 | 15 | 0 | 0 | 0 | 14 |
+| 90d | 2026-09-14 | 3 | 15 | 0 | 0 | 0 | 14 |
+| last180d | 2026-06-16 | 5 | 24 | 0 | 2 | 0 | 29 |
+| 360d | 2025-12-18 | 9 | 29 | 0 | 9 | 0 | 64 |
+| last720d | 2024-12-23 | 10 | 30 | 0 | 9 | 0 | 158 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for sonoscli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:19:00Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:10:30Z._
