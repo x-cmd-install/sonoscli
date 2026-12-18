@@ -32,8 +32,8 @@ x install sonoscli
 
 ## 发布
 
-- **最新版本**: `v0.4.0` (2026-12-12)
-- **最近提交**: 2026-12-12
+- **最新版本**: `v0.4.1` (2026-12-18)
+- **最近提交**: 2026-12-18
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -42,35 +42,35 @@ x install sonoscli
 
 ## 累计统计
 
-- **发布数**: 10 · **已合并 PR**: 30 · **开放 PR**: 0 · **已关闭 issue**: 9 · **开放 issue**: 0 · **提交数**: 158
+- **发布数**: 11 · **已合并 PR**: 31 · **开放 PR**: 0 · **已关闭 issue**: 9 · **开放 issue**: 0 · **提交数**: 159
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 10 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-18 | 3 | 15 | 0 | 0 | 0 | 15 |
-| 90d | 2026-09-18 | 3 | 15 | 0 | 0 | 0 | 15 |
-| last180d | 2026-06-20 | 5 | 24 | 0 | 2 | 0 | 30 |
-| 360d | 2025-12-22 | 9 | 29 | 0 | 9 | 0 | 65 |
-| last720d | 2024-12-27 | 10 | 30 | 0 | 9 | 0 | 158 |
+| 30d | 2026-11-18 | 2 | 11 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-19 | 4 | 16 | 0 | 0 | 0 | 16 |
+| 90d | 2026-09-19 | 4 | 16 | 0 | 0 | 0 | 16 |
+| last180d | 2026-06-21 | 6 | 25 | 0 | 2 | 0 | 31 |
+| 360d | 2025-12-23 | 10 | 30 | 0 | 9 | 0 | 66 |
+| last720d | 2024-12-28 | 11 | 31 | 0 | 9 | 0 | 159 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ASSET-INVENTORY.json](https://github.com/steipete/sonoscli/releases/download/v0.4.0/ASSET-INVENTORY.json) | 2.0 KiB | `other` |
-| [RELEASE-NOTES.md](https://github.com/steipete/sonoscli/releases/download/v0.4.0/RELEASE-NOTES.md) | 3.6 KiB | `other` |
-| [SHA256SUMS](https://github.com/steipete/sonoscli/releases/download/v0.4.0/SHA256SUMS) | 1.0 KiB | `other` |
-| [SIGNING-MANIFEST.json](https://github.com/steipete/sonoscli/releases/download/v0.4.0/SIGNING-MANIFEST.json) | 2.3 KiB | `other` |
-| [sonoscli_0.4.0_darwin_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_darwin_amd64.tar.gz) | 4.5 MiB | `native/darwin/x64` |
-| [sonoscli_0.4.0_darwin_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_darwin_arm64.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
-| [sonoscli_0.4.0_linux_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_linux_amd64.tar.gz) | 4.4 MiB | `native/linux/x64` |
-| [sonoscli_0.4.0_linux_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_linux_arm64.tar.gz) | 3.9 MiB | `native/linux/arm64` |
-| [sonoscli_0.4.0_macos-universal.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_macos-universal.tar.gz) | 8.5 MiB | `native/darwin/x64` |
-| [sonoscli_0.4.0_universal_darwin_all.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_universal_darwin_all.tar.gz) | 8.5 MiB | `native/darwin/x64` |
-| [sonoscli_0.4.0_windows_amd64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_windows_amd64.zip) | 4.5 MiB | `native/win/x64` |
-| [sonoscli_0.4.0_windows_arm64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.0/sonoscli_0.4.0_windows_arm64.zip) | 4.0 MiB | `native/win/arm64` |
+| [ASSET-INVENTORY.json](https://github.com/steipete/sonoscli/releases/download/v0.4.1/ASSET-INVENTORY.json) | 2.0 KiB | `other` |
+| [RELEASE-NOTES.md](https://github.com/steipete/sonoscli/releases/download/v0.4.1/RELEASE-NOTES.md) | 891 B | `other` |
+| [SHA256SUMS](https://github.com/steipete/sonoscli/releases/download/v0.4.1/SHA256SUMS) | 1.0 KiB | `other` |
+| [SIGNING-MANIFEST.json](https://github.com/steipete/sonoscli/releases/download/v0.4.1/SIGNING-MANIFEST.json) | 2.3 KiB | `other` |
+| [sonoscli_0.4.1_darwin_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_darwin_amd64.tar.gz) | 4.5 MiB | `native/darwin/x64` |
+| [sonoscli_0.4.1_darwin_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_darwin_arm64.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
+| [sonoscli_0.4.1_linux_amd64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_linux_amd64.tar.gz) | 4.4 MiB | `native/linux/x64` |
+| [sonoscli_0.4.1_linux_arm64.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_linux_arm64.tar.gz) | 3.9 MiB | `native/linux/arm64` |
+| [sonoscli_0.4.1_macos-universal.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_macos-universal.tar.gz) | 8.6 MiB | `native/darwin/x64` |
+| [sonoscli_0.4.1_universal_darwin_all.tar.gz](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_universal_darwin_all.tar.gz) | 8.6 MiB | `native/darwin/x64` |
+| [sonoscli_0.4.1_windows_amd64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_windows_amd64.zip) | 4.5 MiB | `native/win/x64` |
+| [sonoscli_0.4.1_windows_arm64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.1/sonoscli_0.4.1_windows_arm64.zip) | 4.0 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ sonoscli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T07:12:05Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T06:08:56Z._
