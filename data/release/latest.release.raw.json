@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1071,
       "digest": "sha256:e2e36805021fbfb4d59d41eacf411a6c4c3a0212f09b4fce4b821085743e55ba",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-22T22:30:12Z",
       "updated_at": "2026-12-22T22:30:13Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/SHA256SUMS"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4186746,
       "digest": "sha256:75db2241d22e99bc27d036415df293ae2b65c0e24517ba36800be20ee01eeacc",
-      "download_count": 300,
+      "download_count": 482,
       "created_at": "2026-12-22T22:30:15Z",
       "updated_at": "2026-12-22T22:30:17Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4552115,
       "digest": "sha256:f293fb64ea984b38ee15e9ecca0fcce64a20d961ee11cc1622a856bb5dbc31a1",
-      "download_count": 263,
+      "download_count": 440,
       "created_at": "2026-12-22T22:30:18Z",
       "updated_at": "2026-12-22T22:30:19Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4082457,
       "digest": "sha256:de1f977a7bcb5a40fb72c9e82a3b8daeadb3d7c681f237f0c3f8b1a48f3d267a",
-      "download_count": 246,
+      "download_count": 412,
       "created_at": "2026-12-22T22:30:19Z",
       "updated_at": "2026-12-22T22:30:20Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_linux_arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 4674185,
       "digest": "sha256:2a90c578804b5ea23b22b61cce9cab641763560b58e3da6332795b8c0f78fbd3",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-22T22:30:24Z",
       "updated_at": "2026-12-22T22:30:25Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_windows_amd64.zip"
