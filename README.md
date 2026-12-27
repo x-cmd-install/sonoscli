@@ -38,7 +38,7 @@ Total: **18,832** lines of code across **165** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 195 · **Forks**: 35 · **Open issues**: 9 · **Contributors**: 9
+- **Stars**: 196 · **Forks**: 35 · **Open issues**: 9 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **18,832** lines of code across **165** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 5 | 21 | 0 | 0 | 0 | 21 |
-| last60d | 2026-10-27 | 6 | 23 | 0 | 0 | 0 | 23 |
-| 90d | 2026-09-27 | 7 | 26 | 0 | 0 | 0 | 26 |
-| last180d | 2026-06-29 | 9 | 35 | 0 | 1 | 0 | 40 |
-| 360d | 2025-12-31 | 13 | 40 | 0 | 9 | 0 | 76 |
-| last720d | 2025-01-05 | 14 | 41 | 0 | 9 | 0 | 169 |
+| 30d | 2026-11-27 | 5 | 21 | 0 | 0 | 0 | 21 |
+| last60d | 2026-10-28 | 6 | 23 | 0 | 0 | 0 | 23 |
+| 90d | 2026-09-28 | 7 | 26 | 0 | 0 | 0 | 26 |
+| last180d | 2026-06-30 | 9 | 35 | 0 | 1 | 0 | 36 |
+| 360d | 2026-01-01 | 13 | 40 | 0 | 9 | 0 | 74 |
+| last720d | 2025-01-06 | 14 | 41 | 0 | 9 | 0 | 169 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for sonoscli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:01:40Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:51:50Z._
