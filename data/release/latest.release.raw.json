@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2062,
       "digest": "sha256:5aa5566a500b8cadc18a06e8ebd834f4c836611fd9deb07dcc7bb128e60e5119",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:30:11Z",
       "updated_at": "2026-12-22T22:30:11Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/ASSET-INVENTORY.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 540,
       "digest": "sha256:ab1ea5bf8806d4a4681df8676244494e4c1baf576c48c45ca3eedca5ec191f3b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:30:11Z",
       "updated_at": "2026-12-22T22:30:12Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/RELEASE-NOTES.md"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1071,
       "digest": "sha256:e2e36805021fbfb4d59d41eacf411a6c4c3a0212f09b4fce4b821085743e55ba",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-22T22:30:12Z",
       "updated_at": "2026-12-22T22:30:13Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/SHA256SUMS"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2389,
       "digest": "sha256:c054dd487d5d54b32fa53903927731393da70893d7bd707b71846f778e42a612",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:30:13Z",
       "updated_at": "2026-12-22T22:30:14Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/SIGNING-MANIFEST.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4716517,
       "digest": "sha256:60f1f7da551d9f6f4352850f073235d8e015eba4c234ee5213fa25eed4812138",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T22:30:14Z",
       "updated_at": "2026-12-22T22:30:15Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_darwin_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4186746,
       "digest": "sha256:75db2241d22e99bc27d036415df293ae2b65c0e24517ba36800be20ee01eeacc",
-      "download_count": 646,
+      "download_count": 812,
       "created_at": "2026-12-22T22:30:15Z",
       "updated_at": "2026-12-22T22:30:17Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4552115,
       "digest": "sha256:f293fb64ea984b38ee15e9ecca0fcce64a20d961ee11cc1622a856bb5dbc31a1",
-      "download_count": 617,
+      "download_count": 784,
       "created_at": "2026-12-22T22:30:18Z",
       "updated_at": "2026-12-22T22:30:19Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4082457,
       "digest": "sha256:de1f977a7bcb5a40fb72c9e82a3b8daeadb3d7c681f237f0c3f8b1a48f3d267a",
-      "download_count": 570,
+      "download_count": 724,
       "created_at": "2026-12-22T22:30:19Z",
       "updated_at": "2026-12-22T22:30:20Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_linux_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8902209,
       "digest": "sha256:745f7e9e5b065dfd0297a30d21349e2d8c4a1ba88c712d552fc654e0dd2b06c8",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:30:20Z",
       "updated_at": "2026-12-22T22:30:22Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_macos-universal.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 8902189,
       "digest": "sha256:72e651bdd99b064645b5dd22ce009305e1ca961b5fa80f346f8f5b3c3b46cd61",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:30:22Z",
       "updated_at": "2026-12-22T22:30:23Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_universal_darwin_all.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 4674185,
       "digest": "sha256:2a90c578804b5ea23b22b61cce9cab641763560b58e3da6332795b8c0f78fbd3",
-      "download_count": 12,
+      "download_count": 15,
       "created_at": "2026-12-22T22:30:24Z",
       "updated_at": "2026-12-22T22:30:25Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_windows_amd64.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 4146063,
       "digest": "sha256:2986347dfd0da86dd700389514fc40673b63cca1a6405fcce5f5a461f0f789f2",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T22:30:25Z",
       "updated_at": "2026-12-22T22:30:26Z",
       "browser_download_url": "https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_windows_arm64.zip"
