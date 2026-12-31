@@ -48,12 +48,12 @@ x install sonoscli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 21 | 0 | 0 | 0 | 21 |
-| last60d | 2026-10-31 | 6 | 23 | 0 | 0 | 0 | 23 |
-| 90d | 2026-10-01 | 7 | 26 | 0 | 0 | 0 | 26 |
-| last180d | 2026-07-03 | 8 | 34 | 0 | 1 | 0 | 36 |
-| 360d | 2026-01-04 | 13 | 40 | 0 | 9 | 0 | 74 |
-| last720d | 2025-01-09 | 14 | 41 | 0 | 9 | 0 | 169 |
+| 30d | 2026-12-01 | 5 | 21 | 0 | 0 | 0 | 21 |
+| last60d | 2026-11-01 | 6 | 23 | 0 | 0 | 0 | 23 |
+| 90d | 2026-10-02 | 7 | 26 | 0 | 0 | 0 | 26 |
+| last180d | 2026-07-04 | 8 | 34 | 0 | 1 | 0 | 36 |
+| 360d | 2026-01-05 | 13 | 40 | 0 | 9 | 0 | 74 |
+| last720d | 2025-01-10 | 14 | 41 | 0 | 9 | 0 | 169 |
 
 ## Release 资产
 
@@ -72,14 +72,6 @@ x install sonoscli
 | [sonoscli_0.4.4_windows_amd64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_windows_amd64.zip) | 4.5 MiB | `native/win/x64` |
 | [sonoscli_0.4.4_windows_arm64.zip](https://github.com/steipete/sonoscli/releases/download/v0.4.4/sonoscli_0.4.4_windows_arm64.zip) | 4.0 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/sonoscli) 上共有 **6** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.3.6` | ⚠️ outdated |
-
 ## 改进这些数据
 
 sonoscli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `sonoscli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -89,4 +81,4 @@ sonoscli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:32:36Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:40:09Z._
